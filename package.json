@@ -1,0 +1,16 @@
+{
+  "name": "wa-joiner-runner",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Playwright runner lokal untuk memproses daftar link invite WhatsApp Web.",
+  "main": "joiner.js",
+  "scripts": {
+    "start": "node joiner.js",
+    "check": "node --check joiner.js",
+    "install-browser": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
